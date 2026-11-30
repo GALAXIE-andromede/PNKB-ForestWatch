@@ -132,6 +132,39 @@
           "date": "2026-11-23"
         }
       ]
+    },
+    {
+      "date": "30/11/2026",
+      "status": "ok",
+      "total_loss_ha": 38827.5,
+      "zone_count": 222,
+      "alert_sent": true,
+      "top_zones": [
+        {
+          "type": "deforestation",
+          "lat": -2.2711,
+          "lon": 28.668,
+          "area_ha": 1220.2,
+          "severity": "HIGH",
+          "date": "2026-11-30"
+        },
+        {
+          "type": "deforestation",
+          "lat": -2.3024,
+          "lon": 28.6678,
+          "area_ha": 1116.8,
+          "severity": "HIGH",
+          "date": "2026-11-30"
+        },
+        {
+          "type": "deforestation",
+          "lat": -2.2067,
+          "lon": 28.7455,
+          "area_ha": 1082.8,
+          "severity": "HIGH",
+          "date": "2026-11-30"
+        }
+      ]
     }
   ]
 }
